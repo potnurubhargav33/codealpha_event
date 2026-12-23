@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Log in | Event Registration System{% endblock %}
+{% block page %}login{% endblock %}
+
+{% block content %}
+<section class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-5">
+      <div class="card shadow-sm auth-card">
+        <div class="card-body p-4">
+          <h1 class="h3 fw-bold mb-1">Welcome back</h1>
+          <p class="text-secondary">Log in to register for events and manage your seats.</p>
+
+          <div class="alert alert-danger d-none" id="form-alert" role="alert"></div>
+
+          <form id="login-form" novalidate>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+              <div class="invalid-feedback"></div>
+            </div>
+            <div class="mb-4">
+              <label for="password" class="form-label">Password</label>
+              <input type="password" class="form-control" id="password" name="password" autocomplete="current-password" required>
+              <div class="invalid-feedback"></div>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Log in</button>
+          </form>
+          <p class="text-center text-secondary small mt-3 mb-0">New here? <a href="/signup/" id="to-signup">Create an account</a></p>
+
+          <hr>
+          <div class="small text-secondary">
+            <div class="fw-semibold mb-1">Sample accounts (after running seed_events)</div>
+            <div>User: <code>aarav@college.edu</code> / <code>demo12345</code></div>
+            <div>Admin: <code>admin@example.com</code> / <code>admin12345</code></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

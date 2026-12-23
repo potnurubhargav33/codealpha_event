@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}My Registrations | Event Registration System{% endblock %}
+{% block page %}my_registrations{% endblock %}
+
+{% block content %}
+<section class="page-head">
+  <div class="container py-4">
+    <h1 class="h2 fw-bold mb-1">My registrations</h1>
+    <p class="mb-0 hero-text" id="my-subtitle">Your events and their status.</p>
+  </div>
+</section>
+
+<section class="container py-4">
+  <div id="my-list">
+    <div class="text-center text-secondary py-5"><div class="spinner-border" role="status"></div></div>
+  </div>
+</section>
+{% endblock %}

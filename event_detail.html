@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Event details | Event Registration System{% endblock %}
+{% block page %}event_detail{% endblock %}
+
+{% block content %}
+<section class="container py-4" id="event-root" data-event-id="{{ event_id }}">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="/events/">Events</a></li>
+      <li class="breadcrumb-item active" aria-current="page">Details</li>
+    </ol>
+  </nav>
+  <div id="event-content">
+    <div class="text-center text-secondary py-5"><div class="spinner-border" role="status"></div></div>
+  </div>
+</section>
+{% endblock %}
